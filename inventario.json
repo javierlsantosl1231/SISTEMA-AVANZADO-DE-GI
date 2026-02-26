@@ -1,0 +1,26 @@
+{
+    "001": {
+        "id": "001",
+        "nombre": "PC ESCRITORIO",
+        "cantidad": 19,
+        "precio": 330.0
+    },
+    "002": {
+        "id": "002",
+        "nombre": "PC GAMER",
+        "cantidad": 5,
+        "precio": 680.0
+    },
+    "003": {
+        "id": "003",
+        "nombre": "PC PORTATIL HOGAR",
+        "cantidad": 6,
+        "precio": 360.0
+    },
+    "004": {
+        "id": "004",
+        "nombre": "PC PORTATIL GAMER",
+        "cantidad": 8,
+        "precio": 1620.0
+    }
+}
